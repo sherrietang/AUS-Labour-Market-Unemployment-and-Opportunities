@@ -5,8 +5,8 @@ The preparation process focused on standardising data formats, converting data t
 
 ## Folder Contents
 
-| `clean_data/` | Processed CSV datasets exported from MySQL for subsequent analysis and visualisation. |
-| `sql_script (.sql)` file | SQL queries documenting the data cleaning, transformation, aggregation and preparation process. |
+| `cleaned_datasets` | Processed CSV datasets exported from MySQL for subsequent analysis and visualisation. |
+| `MySQL_Workbench` file | SQL queries documenting the data cleaning, transformation, aggregation and preparation process. |
 
 ## Data Sources & Preparation
 
