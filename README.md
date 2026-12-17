@@ -1,11 +1,11 @@
 # AUS-Labour-Market-Unemployment-and-Opportunities
 
 ### Project Overview
-An exploratory analysis of Australia's labour market between 2021 and Q3-2026, using SQL and Tableau, examining unemployment trends and job opportunities across industries and states.
+An exploratory analysis of Australia's labour market from 2021 to Q3 2026, using SQL and Tableau to examine historical unemployment trends and job vacancy patterns across industries and states, alongside vacancy forecasts through Q2 2027.
 
 ### Business Questions
 - How have unemployment trends evolved across Australian states and territories?
-- Which industries have experienced the most significant changes in unemployment?
+- How has labour demand evolved across Australian industries?
 - How do job vacancies vary across Australian states?
 - What do these indicators reveal about the changing dynamics of Australia's labour market?
 
@@ -16,11 +16,11 @@ Unemployment rates across most states peaked in 2021 during the pandemic period,
 
 **2. Industry Trends in Labour Demand**
 
-Health Care & Social Assistance consistently recorded the highest number of job vacancies among private-sector industries. While Professional, Scientific & Technical Services and Accommodation & Food Services previously ranked second, Professional Services fell to fourth by late 2026, as Retail Trade gained ground.
+Health Care & Social Assistance consistently recorded the highest number of job vacancies among private-sector industries. While Professional, Scientific & Technical Services and Accommodation & Food Services previously ranked second, Professional Services fell to fourth by late 2026 by forecast, as Retail Trade gained ground.
 
 **3. Job Vacancies Across States**
 
-NSW consistently recorded the highest number of job vacancies. QLD overtook VIC in Q2 2024 to become the second-largest state labour market by vacancies, with forecasts indicating that it will retain this position through Q2 2027.
+NSW consistently recorded the highest number of job vacancies. QLD overtook VIC in Q2 2024 to become the second-largest state by vacancies. Forecasts suggest this position will continue through Q2 2027.
 
 **4. Changing Dynamics of Australia's Labour Market**
 
