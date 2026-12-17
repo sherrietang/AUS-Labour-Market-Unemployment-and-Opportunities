@@ -1,2 +1,38 @@
 # AUS-Labour-Market-Unemployment-and-Opportunities
+
+### Project Overview
 An exploratory analysis of Australia's labour market between 2021 and Q3-2026, using SQL and Tableau, examining unemployment trends and job opportunities across industries and states.
+
+### Business Questions
+- How have unemployment trends evolved across Australian states and territories?
+- Which industries have experienced the most significant changes in unemployment?
+- How do job vacancies vary across Australian states?
+- What do these indicators reveal about the changing dynamics of Australia's labour market?
+
+### Key Findings
+**1. Unemployment Trends Across States**
+
+Unemployment rates across most states peaked in 2021 during the pandemic period, eased in 2022–2023, and have rebounded for three consecutive years since 2024. VIC recorded the highest unemployment rate among the states analysed for three consecutive years from 2024.
+
+**2. Industry Trends in Labour Demand**
+
+Health Care & Social Assistance consistently recorded the highest number of job vacancies among private-sector industries. While Professional, Scientific & Technical Services and Accommodation & Food Services previously ranked second, Professional Services fell to fourth by late 2026, as Retail Trade gained ground.
+
+**3. Job Vacancies Across States**
+
+NSW consistently recorded the highest number of job vacancies. QLD overtook VIC in Q2 2024 to become the second-largest state labour market by vacancies, with forecasts indicating that it will retain this position through Q2 2027.
+
+**4. Changing Dynamics of Australia's Labour Market**
+
+Australia's labour market is experiencing divergent trends across states and industries, with unemployment rising alongside shifts in the distribution of job vacancies. These patterns highlight the importance of geographical and industry-level analysis in understanding emerging employment opportunities and labour market pressures.
+
+### Data Sources
+- Australian Bureau of Statistics (ABS)
+- Jobs and Skills Australia (JSA)
+  
+### Tools & Methodology
+1. Data acquisition
+2. Data cleaning and transformation using SQL
+3. Exploratory data analysis
+4. Cross-industry and state comparisons
+5. Tableau visualisation and analytical storytelling
