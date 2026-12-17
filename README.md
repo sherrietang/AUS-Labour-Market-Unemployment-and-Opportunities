@@ -1,7 +1,15 @@
+https://public.tableau.com/views/Australia_labour_market_overview/Overview?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+
 # AUS-Labour-Market-Unemployment-and-Opportunities
 
 ### Project Overview
 An exploratory analysis of Australia's labour market from 2021 to Q3 2026, using SQL and Tableau to examine historical unemployment trends and job vacancy patterns across industries and states, alongside vacancy forecasts through Q2 2027.
+
+### Explore the Interactive Tableau Story
+
+[**View Interactive Tableau Story →**]([YOUR_TABLEAU_PUBLIC_URL](https://public.tableau.com/views/Australia_labour_market_overview/Overview?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link))
+
+Explore interactive visualisations of unemployment trends and job vacancy patterns across Australian states and industries, including historical comparisons and vacancy forecasts.
 
 ### Business Questions
 - How have unemployment trends evolved across Australian states and territories?
