@@ -1,11 +1,11 @@
 # SQL Data Cleaning & Preparation
 
-This folder contains the cleaned datasets and SQL scripts developed using MySQL Workbench to prepare for exploratory analysis and Tableau visualisation.
+This folder contains the four cleaned datasets and SQL scripts developed using MySQL Workbench to prepare for exploratory analysis and Tableau visualisation.
 The preparation process focused on standardising data formats, converting data types, aligning reporting periods and transforming source measures into consistent units for analysis.
 
 ## Folder Contents
 
-| `cleaned_data/` | Processed CSV datasets exported from MySQL for subsequent analysis and visualisation. |
+| `clean_data/` | Processed CSV datasets exported from MySQL for subsequent analysis and visualisation. |
 | `sql_script (.sql)` file | SQL queries documenting the data cleaning, transformation, aggregation and preparation process. |
 
 ## Data Sources & Preparation
