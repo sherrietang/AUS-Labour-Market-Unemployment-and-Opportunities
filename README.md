@@ -32,7 +32,7 @@ Australia's labour market is experiencing divergent trends across states and ind
   
 ### Tools & Methodology
 1. Data acquisition
-2. Data cleaning and transformation using SQL
+2. Data cleaning and transformation using MySQL
 3. Exploratory data analysis
 4. Cross-industry and state comparisons
 5. Tableau visualisation and analytical storytelling
