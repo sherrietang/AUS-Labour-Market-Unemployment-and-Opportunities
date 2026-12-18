@@ -4,11 +4,8 @@
 ### Project Overview
 An exploratory analysis of Australia's labour market from 2021 to Q3 2026, using SQL and Tableau to examine historical unemployment trends and job vacancy patterns across industries and states, alongside vacancy forecasts through Q2 2027.
 
-### Explore the Interactive Tableau Story
+**[Explore the interactive Tableau story →](https://public.tableau.com/views/Australia_labour_market_overview/Overview?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
 
-**View Interactive Tableau Story →**https://public.tableau.com/views/Australia_labour_market_overview/Overview?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
-
-Explore interactive visualisations of unemployment trends and job vacancy patterns across Australian states and industries, including historical comparisons and vacancy forecasts.
 
 ### Business Questions
 - How have unemployment trends evolved across Australian states and territories?
@@ -40,13 +37,31 @@ NSW consistently recorded the highest number of job vacancies. QLD overtook VIC 
 
 Australia's labour market is experiencing divergent trends across states and industries, with unemployment rising alongside shifts in the distribution of job vacancies. These patterns highlight the importance of geographical and industry-level analysis in understanding emerging employment opportunities and labour market pressures.
 
+
+### Skills demonstrated
+
+SQL data preparation · Time series analysis · Exploratory data analysis · Tableau dashboards · Data storytelling
+  
+### Tools & Methodology
+- Data acquisition
+- Data cleaning and transformation using MySQL
+- Exploratory data analysis
+- Tableau visualisation and analytical storytelling
+
+### Repository guide
+- Path 'SQL/MySQL_Workbench/sql_script': MySQL queries for consolidation, date handling and aggregation
+- Path 'SQL/clean_datasets/': SQL transformed CSV extracts for Tableau visualisation
+- Path 'data/datasets': Raw labour market data downloads from public website for SQL transformation
+- Path 'visualisation': Tableau packaged workbook and dashboard snapshots
+
+
 ### Data Sources
 - Australian Bureau of Statistics (ABS)
 - Jobs and Skills Australia (JSA)
-  
-### Tools & Methodology
-1. Data acquisition
-2. Data cleaning and transformation using MySQL
-3. Exploratory data analysis
-4. Cross-industry and state comparisons
-5. Tableau visualisation and analytical storytelling
+
+### Skills demonstrated
+
+· SQL data preparation · Time series analysis · Exploratory data analysis · Tableau dashboards · Data storytelling
+
+### Author 
+Sherrie Tang, [Linkedin Profile](https://www.linkedin.com/in/sherrietang/)
